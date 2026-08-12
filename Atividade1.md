@@ -292,4 +292,4 @@ Programar aplicações para executar
 várias partes de uma tarefa simultaneamente.
 ```
 
-A distinção mais importante é: **distribuído significa componentes separados que cooperam através de comunicação; paralelo significa trabalho sendo executado simultaneamente**. Os conceitos não são mutuamente exclusivos: um sistema distribuído também pode utilizar processamento paralelo. ([ibm.com](https://www.ibm.com/think/topics/parallel-computing?utm_source=chatgpt.com))
+A distinção mais importante é: **distribuído significa componentes separados que cooperam através de comunicação; paralelo significa trabalho sendo executado simultaneamente**. Os conceitos não são mutuamente exclusivos: um sistema distribuído também pode utilizar processamento paralelo. 
